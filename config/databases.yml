@@ -1,0 +1,19 @@
+databases:
+  replication_demo:
+    host: localhost
+    port: 55432
+    user: replication
+    password: replication
+    dbname: replication_demo
+    replication_file: data/replication_replication_demo.jsonl
+    export_batch_size: 200
+    export_interval_seconds: 2
+  replication_restore:
+    host: localhost
+    port: 55432
+    user: replication
+    password: replication
+    dbname: replication_restore
+    replication_file: data/replication_replication_restore.jsonl
+    export_batch_size: 200
+    export_interval_seconds: 2
